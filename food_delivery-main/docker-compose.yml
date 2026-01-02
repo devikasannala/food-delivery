@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    ports: ["8000:8000"]
+  db:
+    image: mysql:8
+    environment:
+      MYSQL_DATABASE: food_delivery
+      MYSQL_ROOT_PASSWORD: Eshwar1@
+  redis:
+    image: redis
